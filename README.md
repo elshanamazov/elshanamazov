@@ -5,29 +5,26 @@
 </div>
 <hr>
 
-### Languages and Tools
+## Tech Stack
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="30" alt="jest logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vite" height="30" alt="vite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="30" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="30" alt="sass logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="30" alt="tailwindcss logo"  />
-</div>
+**Frontend**  
+![React, TypeScript, Next.js, JavaScript, HTML, CSS, Redux, Sass, Tailwind CSS](https://skillicons.dev/icons?i=react,ts,nextjs,js,html,css,redux,sass,tailwind)
+![MobX](https://img.shields.io/badge/MobX-FF9955?style=flat&logo=mobx&logoColor=white)
+
+**Backend & Database**  
+![Node.js, Express, MongoDB](https://skillicons.dev/icons?i=nodejs,express,mongodb)
+
+**Build, Testing & UI**  
+![Vite, Webpack, Babel, Jest, Cypress](https://skillicons.dev/icons?i=vite,webpack,babel,jest,cypress)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat&logo=storybook&logoColor=white)
+![React Testing Library](https://img.shields.io/badge/React_Testing_Library-E33332?style=flat&logo=testinglibrary&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2E8555?style=flat)
+
+**Version Control & CI/CD**  
+![Git, GitHub Actions, GitLab CI, Docker](https://skillicons.dev/icons?i=git,githubactions,gitlab,docker)
+
+**Architecture & Practices**  
+Micro-frontends (single-spa, SystemJS) · SPA · REST APIs · Monorepos · Agile/Scrum · Spec-Driven Development (SDD) · AI-assisted development
 
 ###
 
