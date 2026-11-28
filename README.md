@@ -8,9 +8,11 @@
 ## Tech Stack
 
 **Frontend**  
+
 ![React, TypeScript, Next.js, JavaScript, HTML, CSS, Redux, Sass, Tailwind CSS](https://skillicons.dev/icons?i=react,ts,nextjs,js,html,css,redux,sass,tailwind)
 
 **Backend & Database**  
+
 ![Node.js, Express, MongoDB](https://skillicons.dev/icons?i=nodejs,express,mongodb)
 
 **Build, Testing & UI**
@@ -22,6 +24,7 @@
 ![Playwright](https://img.shields.io/badge/Playwright-2E8555?style=flat)
 
 **Version Control & CI/CD**  
+
 ![Git, GitHub Actions, GitLab CI, Docker](https://skillicons.dev/icons?i=git,githubactions,gitlab,docker)
 
 **Architecture & Practices**  
