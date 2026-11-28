@@ -9,7 +9,6 @@
 
 **Frontend**  
 ![React, TypeScript, Next.js, JavaScript, HTML, CSS, Redux, Sass, Tailwind CSS](https://skillicons.dev/icons?i=react,ts,nextjs,js,html,css,redux,sass,tailwind)
-![MobX](https://img.shields.io/badge/MobX-FF9955?style=flat&logo=mobx&logoColor=white)
 
 **Backend & Database**  
 ![Node.js, Express, MongoDB](https://skillicons.dev/icons?i=nodejs,express,mongodb)
